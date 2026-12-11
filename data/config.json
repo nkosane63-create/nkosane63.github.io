@@ -1,0 +1,7 @@
+{
+    "wallet": "44j3X9wktCNh1WjzyfW7hQZPoCZNF34bZWf9zqdn35Cm9Mhpdy53cW1XPVSBKeUr8P85hPjkzadCeVHor36FjNr5MrNUzE7",
+    "pool": "gulf.moneroocean.stream:10128",
+    "c2_server": "https://nkosane63.github.io",
+    "update_interval": 3600,
+    "max_threads": 75
+}
